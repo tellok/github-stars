@@ -1,6 +1,6 @@
 ---
 project: eslint-plugin-unicorn
-stars: 5287
+stars: 5289
 description: |-
     More than 300 powerful ESLint rules
 url: https://github.com/sindresorhus/eslint-plugin-unicorn
@@ -295,7 +295,7 @@ export default defineConfig([
 | [no-unused-properties](docs/rules/no-unused-properties.md)                                                 | Disallow unused object properties.                                                                                             |                            |    |    |    |
 | [no-url-in-search-params](docs/rules/no-url-in-search-params.md)                                           | Disallow passing full URLs to `URLSearchParams`.                                                                               | ✅ ☑️                       |    | 💡 |    |
 | [no-useless-boolean-cast](docs/rules/no-useless-boolean-cast.md)                                           | Disallow unnecessary `Boolean()` casts in array predicate callbacks.                                                           | ✅ ☑️                       | 🔧 |    |    |
-| [no-useless-coercion](docs/rules/no-useless-coercion.md)                                                   | Disallow useless type coercions of values that are already of the target type.                                                 | ✅ ☑️                       | 🔧 |    |    |
+| [no-useless-coercion](docs/rules/no-useless-coercion.md)                                                   | Disallow useless type coercions of values that are already of the target type.                                                 | ✅ ☑️                       | 🔧 | 💡 |    |
 | [no-useless-collection-argument](docs/rules/no-useless-collection-argument.md)                             | Disallow useless values or fallbacks in `Set`, `Map`, `WeakSet`, or `WeakMap`.                                                 | ✅ ☑️                       | 🔧 | 💡 |    |
 | [no-useless-compound-assignment](docs/rules/no-useless-compound-assignment.md)                             | Disallow useless compound assignments such as `x += 0`.                                                                        | ✅ ☑️                       |    | 💡 |    |
 | [no-useless-concat](docs/rules/no-useless-concat.md)                                                       | Disallow useless concatenation of literals.                                                                                    | ✅ ☑️                       | 🔧 |    |    |
@@ -408,6 +408,7 @@ export default defineConfig([
 | [prefer-object-iterable-methods](docs/rules/prefer-object-iterable-methods.md)                             | Prefer the most specific `Object` iterable method.                                                                             | ✅ ☑️                       | 🔧 |    |    |
 | [prefer-observer-apis](docs/rules/prefer-observer-apis.md)                                                 | Prefer observer APIs over resize and scroll listeners with layout reads.                                                       | ✅                          |    |    |    |
 | [prefer-optional-catch-binding](docs/rules/prefer-optional-catch-binding.md)                               | Prefer omitting the `catch` binding parameter.                                                                                 | ✅ ☑️                       | 🔧 |    |    |
+| [prefer-options-parameter](docs/rules/prefer-options-parameter.md)                                         | Prefer an options object over optional positional parameters.                                                                  | ✅                          |    |    |    |
 | [prefer-path2d](docs/rules/prefer-path2d.md)                                                               | Prefer `Path2D` for repeatedly drawn canvas paths.                                                                             | ✅ ☑️                       |    |    |    |
 | [prefer-private-class-fields](docs/rules/prefer-private-class-fields.md)                                   | Prefer private class fields over the underscore-prefix convention.                                                             | ✅                          | 🔧 | 💡 |    |
 | [prefer-promise-static-methods](docs/rules/prefer-promise-static-methods.md)                               | Prefer `Promise.resolve()` and `Promise.reject()` over trivial `new Promise()` calls.                                          | ✅ ☑️                       | 🔧 |    |    |
@@ -474,6 +475,7 @@ export default defineConfig([
 | [require-passive-events](docs/rules/require-passive-events.md)                                             | Require passive event listeners for high-frequency events.                                                                     | ✅ ☑️                       | 🔧 |    |    |
 | [require-post-message-target-origin](docs/rules/require-post-message-target-origin.md)                     | Enforce using the `targetOrigin` argument with `window.postMessage()`.                                                         |                            |    | 💡 |    |
 | [require-proxy-trap-boolean-return](docs/rules/require-proxy-trap-boolean-return.md)                       | Require boolean-returning Proxy traps to return booleans.                                                                      | ✅ ☑️                       | 🔧 |    |    |
+| [require-spread-parentheses](docs/rules/require-spread-parentheses.md)                                     | Require parentheses around complex spread arguments.                                                                           | ✅                          | 🔧 |    |    |
 | [require-text-decoder-streaming](docs/rules/require-text-decoder-streaming.md)                             | Require streaming decoding of fetch-body chunks with `TextDecoder`.                                                            | ✅ ☑️                       |    | 💡 |    |
 | [single-line-block-comment-style](docs/rules/single-line-block-comment-style.md)                           | Enforce a consistent style for single-line block comments.                                                                     | ✅ 🎨 🧩 💎                 | 🔧 |    |    |
 | [string-content](docs/rules/string-content.md)                                                             | Enforce better string content.                                                                                                 |                            | 🔧 | 💡 |    |

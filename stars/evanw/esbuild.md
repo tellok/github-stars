@@ -1,6 +1,6 @@
 ---
 project: esbuild
-stars: 40121
+stars: 40134
 description: |-
     An extremely fast bundler for the web
 url: https://github.com/evanw/esbuild

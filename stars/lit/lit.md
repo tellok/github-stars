@@ -1,6 +1,6 @@
 ---
 project: lit
-stars: 21887
+stars: 21899
 description: |-
     Lit is a simple library for building fast, lightweight web components.
 url: https://github.com/lit/lit

@@ -1,6 +1,6 @@
 ---
 project: winston
-stars: 24528
+stars: 24526
 description: |-
     A logger for just about everything.
 url: https://github.com/winstonjs/winston

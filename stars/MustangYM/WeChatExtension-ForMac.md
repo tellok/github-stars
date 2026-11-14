@@ -1,6 +1,6 @@
 ---
 project: WeChatExtension-ForMac
-stars: 22512
+stars: 22504
 description: |-
     A plugin for Mac WeChat
 url: https://github.com/MustangYM/WeChatExtension-ForMac

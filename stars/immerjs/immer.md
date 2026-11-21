@@ -1,6 +1,6 @@
 ---
 project: immer
-stars: 29003
+stars: 29005
 description: |-
     Create the next immutable state by mutating the current one
 url: https://github.com/immerjs/immer

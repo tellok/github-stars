@@ -1,6 +1,6 @@
 ---
 project: iptv
-stars: 143998
+stars: 144450
 description: |-
     Collection of publicly available IPTV channels from all over the world
 url: https://github.com/iptv-org/iptv

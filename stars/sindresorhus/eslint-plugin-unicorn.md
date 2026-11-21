@@ -1,6 +1,6 @@
 ---
 project: eslint-plugin-unicorn
-stars: 5289
+stars: 5296
 description: |-
     More than 300 powerful ESLint rules
 url: https://github.com/sindresorhus/eslint-plugin-unicorn
@@ -151,6 +151,7 @@ export default defineConfig([
 | [no-abusive-eslint-disable](docs/rules/no-abusive-eslint-disable.md)                                       | Enforce specifying rules to disable in `eslint-disable` comments.                                                              | ✅ 🎨 🌐 🧩 📚 💎 🛠️ 📋 ☑️ |    |    |    |
 | [no-accessor-recursion](docs/rules/no-accessor-recursion.md)                                               | Disallow recursive access to `this` within getters and setters.                                                                | ✅ ☑️                       |    |    |    |
 | [no-accidental-bitwise-operator](docs/rules/no-accidental-bitwise-operator.md)                             | Disallow bitwise operators where a logical operator was likely intended.                                                       | ✅ ☑️                       |    | 💡 |    |
+| [no-adjacent-block-comments](docs/rules/no-adjacent-block-comments.md)                                     | Disallow adjacent plain block comments that can be merged.                                                                     | ✅ 🎨 🧩 💎                 | 🔧 |    |    |
 | [no-anonymous-default-export](docs/rules/no-anonymous-default-export.md)                                   | Disallow anonymous functions and classes as the default export.                                                                | ✅ ☑️                       |    | 💡 |    |
 | [no-array-callback-reference](docs/rules/no-array-callback-reference.md)                                   | Prevent passing a function reference directly to iterator methods.                                                             | ✅                          |    | 💡 |    |
 | [no-array-concat-in-loop](docs/rules/no-array-concat-in-loop.md)                                           | Disallow array accumulation with `Array#concat()` in loops.                                                                    | ✅                          |    |    |    |
@@ -226,6 +227,7 @@ export default defineConfig([
 | [no-loop-iterable-mutation](docs/rules/no-loop-iterable-mutation.md)                                       | Disallow mutating a loop iterable during iteration.                                                                            | ✅                          |    |    |    |
 | [no-loss-of-precision](docs/rules/no-loss-of-precision.md)                                                 | Disallow numeric literals that lose precision when represented as IEEE 754 binary64 values.                                    |                            |    |    |    |
 | [no-magic-array-flat-depth](docs/rules/no-magic-array-flat-depth.md)                                       | Disallow a magic number as the `depth` argument in `Array#flat(…).`                                                            | ✅ ☑️                       |    |    |    |
+| [no-magic-escape-sequences](docs/rules/no-magic-escape-sequences.md)                                       | Require names for numeric escape sequences in strings and JSX.                                                                 | ✅                          |    |    |    |
 | [no-manually-wrapped-comments](docs/rules/no-manually-wrapped-comments.md)                                 | Disallow manually wrapped comments.                                                                                            |                            | 🔧 |    |    |
 | [no-mismatched-map-key](docs/rules/no-mismatched-map-key.md)                                               | Disallow checking a Map key before accessing a different key.                                                                  | ✅                          |    |    |    |
 | [no-misrefactored-assignment](docs/rules/no-misrefactored-assignment.md)                                   | Disallow misrefactored compound assignments where the target is duplicated in the right-hand side.                             | ✅ ☑️                       |    | 💡 |    |
@@ -241,7 +243,7 @@ export default defineConfig([
 | [no-new-buffer](docs/rules/no-new-buffer.md)                                                               | Enforce the use of `Buffer.from()` and `Buffer.alloc()` instead of the deprecated `new Buffer()`.                              | ✅ ☑️                       | 🔧 | 💡 |    |
 | [no-non-function-verb-prefix](docs/rules/no-non-function-verb-prefix.md)                                   | Disallow non-function values with function-style verb prefixes.                                                                | ✅                          |    |    | 💭 |
 | [no-nonstandard-builtin-properties](docs/rules/no-nonstandard-builtin-properties.md)                       | Disallow non-standard properties on built-in objects.                                                                          | ✅ ☑️                       |    |    |    |
-| [no-null](docs/rules/no-null.md)                                                                           | Disallow the use of the `null` literal.                                                                                        | ✅                          | 🔧 | 💡 |    |
+| [no-null](docs/rules/no-null.md)                                                                           | Disallow the use of `null`.                                                                                                    | ✅                          | 🔧 | 💡 |    |
 | [no-object-as-default-parameter](docs/rules/no-object-as-default-parameter.md)                             | Disallow the use of objects as default parameters.                                                                             | ✅ ☑️                       |    |    |    |
 | [no-object-methods-with-collections](docs/rules/no-object-methods-with-collections.md)                     | Disallow `Object` methods with `Map` or `Set`.                                                                                 | ✅                          |    | 💡 |    |
 | [no-optional-chaining-on-undeclared-variable](docs/rules/no-optional-chaining-on-undeclared-variable.md)   | Disallow optional chaining on undeclared variables.                                                                            | ✅                          |    |    |    |
@@ -396,6 +398,7 @@ export default defineConfig([
 | [prefer-modern-dom-apis](docs/rules/prefer-modern-dom-apis.md)                                             | Prefer modern DOM APIs.                                                                                                        | ✅ ☑️                       | 🔧 | 💡 |    |
 | [prefer-modern-math-apis](docs/rules/prefer-modern-math-apis.md)                                           | Prefer modern `Math` APIs over legacy patterns.                                                                                | ✅ ☑️                       | 🔧 | 💡 |    |
 | [prefer-module](docs/rules/prefer-module.md)                                                               | Prefer JavaScript modules (ESM) over CommonJS.                                                                                 | ✅ ☑️                       | 🔧 | 💡 |    |
+| [prefer-named-character-references](docs/rules/prefer-named-character-references.md)                       | Prefer named character references over numeric references.                                                                     | ✅ 🎨 🌐 🧩 📚 💎 🛠️ 📋    | 🔧 | 💡 |    |
 | [prefer-native-coercion-functions](docs/rules/prefer-native-coercion-functions.md)                         | Prefer using `String`, `Number`, `BigInt`, `Boolean`, and `Symbol` directly.                                                   | ✅ ☑️                       | 🔧 | 💡 |    |
 | [prefer-negative-index](docs/rules/prefer-negative-index.md)                                               | Prefer negative index over `.length - index` when possible.                                                                    | ✅ ☑️                       | 🔧 | 💡 |    |
 | [prefer-node-protocol](docs/rules/prefer-node-protocol.md)                                                 | Prefer using the `node:` protocol when importing Node.js builtin modules.                                                      | ✅ ☑️                       | 🔧 |    |    |
@@ -438,6 +441,7 @@ export default defineConfig([
 | [prefer-smaller-scope](docs/rules/prefer-smaller-scope.md)                                                 | Prefer declaring variables and type aliases in the smallest possible scope.                                                    | ✅                          | 🔧 |    |    |
 | [prefer-split-limit](docs/rules/prefer-split-limit.md)                                                     | Prefer `String#split()` with a limit.                                                                                          | ✅ ☑️                       | 🔧 |    |    |
 | [prefer-spread](docs/rules/prefer-spread.md)                                                               | Prefer the spread operator over `Array.from(…)`, `Array#concat(…)`, `Array#{slice,toSpliced}()`, and trivial `for…of` copies.  | ✅                          | 🔧 | 💡 |    |
+| [prefer-string-coercion](docs/rules/prefer-string-coercion.md)                                             | Prefer `String()` for decimal string conversion of numbers.                                                                    | ✅                          | 🔧 |    |    |
 | [prefer-string-match-all](docs/rules/prefer-string-match-all.md)                                           | Prefer `String#matchAll()` over `RegExp#exec()` loops.                                                                         | ✅ ☑️                       | 🔧 |    |    |
 | [prefer-string-pad-start-end](docs/rules/prefer-string-pad-start-end.md)                                   | Prefer `String#padStart()` and `String#padEnd()` over manual string padding.                                                   | ✅ ☑️                       | 🔧 | 💡 |    |
 | [prefer-string-raw](docs/rules/prefer-string-raw.md)                                                       | Prefer using the `String.raw` tag to avoid escaping `\`.                                                                       | ✅ ☑️                       | 🔧 | 💡 |    |
@@ -547,6 +551,7 @@ These rules also work on specific non-JavaScript languages:
 | [`indent`](docs/rules/indent.md) | ✅ |  | ✅ |  |  |  |  |
 | [`key-name-casing`](docs/rules/key-name-casing.md) |  |  | ✅ |  | ✅ | ✅ | ✅ |
 | [`name-replacements`](docs/rules/name-replacements.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [`no-adjacent-block-comments`](docs/rules/no-adjacent-block-comments.md) | ✅ |  | ✅ |  | ✅ |  |  |
 | [`no-asterisk-prefix-in-documentation-comments`](docs/rules/no-asterisk-prefix-in-documentation-comments.md) | ✅ |  | ✅ |  | ✅ |  |  |
 | [`no-conflicting-constraints`](docs/rules/no-conflicting-constraints.md) | ✅ | ✅ |  |  |  |  |  |
 | [`no-empty-file`](docs/rules/no-empty-file.md) | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -565,6 +570,7 @@ These rules also work on specific non-JavaScript languages:
 | [`numeric-separators-style`](docs/rules/numeric-separators-style.md) |  |  |  |  | ✅ | ✅ |  |
 | [`prefer-escaped-irregular-whitespace`](docs/rules/prefer-escaped-irregular-whitespace.md) |  |  | ✅ |  | ✅ | ✅ |  |
 | [`prefer-literal-ascii`](docs/rules/prefer-literal-ascii.md) | ✅ |  | ✅ |  | ✅ |  |  |
+| [`prefer-named-character-references`](docs/rules/prefer-named-character-references.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [`prefer-short-escape-sequences`](docs/rules/prefer-short-escape-sequences.md) |  |  | ✅ |  | ✅ | ✅ |  |
 | [`relative-url-style`](docs/rules/relative-url-style.md) | ✅ | ✅ |  | ✅ |  |  |  |
 | [`require-frontmatter-fields`](docs/rules/require-frontmatter-fields.md) |  |  |  | ✅ |  |  |  |
@@ -585,6 +591,7 @@ Enabled by the [`recommended-css`](#non-javascript-recommended-configs) preset:
 - [`filename-case`](docs/rules/filename-case.md): Enforce a case style for filenames and directory names.
 - [`name-replacements`](docs/rules/name-replacements.md): Enforce replacements for variable, property, and filenames.
 - [`no-abusive-eslint-disable`](docs/rules/no-abusive-eslint-disable.md): Enforce specifying rules to disable in `eslint-disable` comments.
+- [`no-adjacent-block-comments`](docs/rules/no-adjacent-block-comments.md): Disallow adjacent plain block comments that can be merged.
 - [`no-asterisk-prefix-in-documentation-comments`](docs/rules/no-asterisk-prefix-in-documentation-comments.md): Disallow asterisk prefixes and shared indentation in multiline comments.
 - [`no-conflicting-constraints`](docs/rules/no-conflicting-constraints.md): Disallow conflicting CSS query and HTML form constraints.
 - [`no-empty-file`](docs/rules/no-empty-file.md): Disallow empty files.
@@ -595,6 +602,7 @@ Enabled by the [`recommended-css`](#non-javascript-recommended-configs) preset:
 - [`number-literal-case`](docs/rules/number-literal-case.md): Enforce proper case for numeric literals.
 - [`prefer-https`](docs/rules/prefer-https.md): Prefer HTTPS over HTTP.
 - [`prefer-literal-ascii`](docs/rules/prefer-literal-ascii.md): Prefer literal printable ASCII characters over escape sequences.
+- [`prefer-named-character-references`](docs/rules/prefer-named-character-references.md): Prefer named character references over numeric references.
 - [`relative-url-style`](docs/rules/relative-url-style.md): Enforce consistent relative URL style.
 - [`single-line-block-comment-style`](docs/rules/single-line-block-comment-style.md): Enforce a consistent style for single-line block comments.
 - [`text-encoding-identifier-case`](docs/rules/text-encoding-identifier-case.md): Enforce consistent case for text encoding identifiers.
@@ -624,6 +632,7 @@ Enabled by the [`recommended-html`](#non-javascript-recommended-configs) preset:
 - [`no-invalid-integrity`](docs/rules/no-invalid-integrity.md): Disallow invalid subresource integrity metadata.
 - [`no-leading-empty-lines`](docs/rules/no-leading-empty-lines.md): Disallow empty lines at the beginning of a file.
 - [`prefer-https`](docs/rules/prefer-https.md): Prefer HTTPS over HTTP.
+- [`prefer-named-character-references`](docs/rules/prefer-named-character-references.md): Prefer named character references over numeric references.
 - [`relative-url-style`](docs/rules/relative-url-style.md): Enforce consistent relative URL style.
 - [`text-encoding-identifier-case`](docs/rules/text-encoding-identifier-case.md): Enforce consistent case for text encoding identifiers.
 
@@ -645,6 +654,7 @@ Enabled by the [`recommended-json`](#non-javascript-recommended-configs) preset:
 - [`filename-case`](docs/rules/filename-case.md): Enforce a case style for filenames and directory names.
 - [`name-replacements`](docs/rules/name-replacements.md): Enforce replacements for variable, property, and filenames.
 - [`no-abusive-eslint-disable`](docs/rules/no-abusive-eslint-disable.md): Enforce specifying rules to disable in `eslint-disable` comments.
+- [`no-adjacent-block-comments`](docs/rules/no-adjacent-block-comments.md): Disallow adjacent plain block comments that can be merged.
 - [`no-asterisk-prefix-in-documentation-comments`](docs/rules/no-asterisk-prefix-in-documentation-comments.md): Disallow asterisk prefixes and shared indentation in multiline comments.
 - [`no-empty-file`](docs/rules/no-empty-file.md): Disallow empty files.
 - [`no-leading-empty-lines`](docs/rules/no-leading-empty-lines.md): Disallow empty lines at the beginning of a file.
@@ -653,6 +663,7 @@ Enabled by the [`recommended-json`](#non-javascript-recommended-configs) preset:
 - [`prefer-escaped-irregular-whitespace`](docs/rules/prefer-escaped-irregular-whitespace.md): Prefer escape sequences for irregular whitespace characters.
 - [`prefer-https`](docs/rules/prefer-https.md): Prefer HTTPS over HTTP.
 - [`prefer-literal-ascii`](docs/rules/prefer-literal-ascii.md): Prefer literal printable ASCII characters over escape sequences.
+- [`prefer-named-character-references`](docs/rules/prefer-named-character-references.md): Prefer named character references over numeric references.
 - [`prefer-short-escape-sequences`](docs/rules/prefer-short-escape-sequences.md): Prefer shorter alternatives to Unicode escape sequences.
 - [`single-line-block-comment-style`](docs/rules/single-line-block-comment-style.md): Enforce a consistent style for single-line block comments.
 
@@ -678,6 +689,7 @@ Enabled by the [`recommended-markdown`](#non-javascript-recommended-configs) pre
 - [`no-empty-link-text`](docs/rules/no-empty-link-text.md): Disallow empty link text in Markdown.
 - [`no-leading-empty-lines`](docs/rules/no-leading-empty-lines.md): Disallow empty lines at the beginning of a file.
 - [`prefer-https`](docs/rules/prefer-https.md): Prefer HTTPS over HTTP.
+- [`prefer-named-character-references`](docs/rules/prefer-named-character-references.md): Prefer named character references over numeric references.
 - [`relative-url-style`](docs/rules/relative-url-style.md): Enforce consistent relative URL style.
 
 Opt-in:
@@ -698,6 +710,7 @@ Enabled by the [`recommended-soml`](#non-javascript-recommended-configs) preset:
 - [`filename-case`](docs/rules/filename-case.md): Enforce a case style for filenames and directory names.
 - [`name-replacements`](docs/rules/name-replacements.md): Enforce replacements for variable, property, and filenames.
 - [`no-abusive-eslint-disable`](docs/rules/no-abusive-eslint-disable.md): Enforce specifying rules to disable in `eslint-disable` comments.
+- [`no-adjacent-block-comments`](docs/rules/no-adjacent-block-comments.md): Disallow adjacent plain block comments that can be merged.
 - [`no-asterisk-prefix-in-documentation-comments`](docs/rules/no-asterisk-prefix-in-documentation-comments.md): Disallow asterisk prefixes and shared indentation in multiline comments.
 - [`no-leading-empty-lines`](docs/rules/no-leading-empty-lines.md): Disallow empty lines at the beginning of a file.
 - [`no-zero-fractions`](docs/rules/no-zero-fractions.md): Require consistent decimal numbers without redundant zeros.
@@ -706,6 +719,7 @@ Enabled by the [`recommended-soml`](#non-javascript-recommended-configs) preset:
 - [`prefer-escaped-irregular-whitespace`](docs/rules/prefer-escaped-irregular-whitespace.md): Prefer escape sequences for irregular whitespace characters.
 - [`prefer-https`](docs/rules/prefer-https.md): Prefer HTTPS over HTTP.
 - [`prefer-literal-ascii`](docs/rules/prefer-literal-ascii.md): Prefer literal printable ASCII characters over escape sequences.
+- [`prefer-named-character-references`](docs/rules/prefer-named-character-references.md): Prefer named character references over numeric references.
 - [`prefer-short-escape-sequences`](docs/rules/prefer-short-escape-sequences.md): Prefer shorter alternatives to Unicode escape sequences.
 - [`single-line-block-comment-style`](docs/rules/single-line-block-comment-style.md): Enforce a consistent style for single-line block comments.
 
@@ -736,6 +750,7 @@ Enabled by the [`recommended-toml`](#non-javascript-recommended-configs) preset:
 - [`numeric-separators-style`](docs/rules/numeric-separators-style.md): Enforce the style of numeric separators by correctly grouping digits.
 - [`prefer-escaped-irregular-whitespace`](docs/rules/prefer-escaped-irregular-whitespace.md): Prefer escape sequences for irregular whitespace characters.
 - [`prefer-https`](docs/rules/prefer-https.md): Prefer HTTPS over HTTP.
+- [`prefer-named-character-references`](docs/rules/prefer-named-character-references.md): Prefer named character references over numeric references.
 - [`prefer-short-escape-sequences`](docs/rules/prefer-short-escape-sequences.md): Prefer shorter alternatives to Unicode escape sequences.
 
 Opt-in:
@@ -762,6 +777,7 @@ Enabled by the [`recommended-yaml`](#non-javascript-recommended-configs) preset:
 - [`no-zero-fractions`](docs/rules/no-zero-fractions.md): Require consistent decimal numbers without redundant zeros.
 - [`number-literal-case`](docs/rules/number-literal-case.md): Enforce proper case for numeric literals.
 - [`prefer-https`](docs/rules/prefer-https.md): Prefer HTTPS over HTTP.
+- [`prefer-named-character-references`](docs/rules/prefer-named-character-references.md): Prefer named character references over numeric references.
 
 Opt-in:
 

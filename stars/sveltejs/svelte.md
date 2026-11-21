@@ -1,6 +1,6 @@
 ---
 project: svelte
-stars: 88742
+stars: 89847
 description: |-
     web development for the rest of us
 url: https://github.com/sveltejs/svelte

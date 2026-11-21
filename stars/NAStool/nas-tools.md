@@ -1,6 +1,6 @@
 ---
 project: nas-tools
-stars: 8984
+stars: 8979
 description: |-
     NAS媒体库管理工具
 url: https://github.com/NAStool/nas-tools

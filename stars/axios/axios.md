@@ -1,6 +1,6 @@
 ---
 project: axios
-stars: 109391
+stars: 109389
 description: |-
     Promise based HTTP client for the browser and node.js
 url: https://github.com/axios/axios

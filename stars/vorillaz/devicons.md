@@ -1,6 +1,6 @@
 ---
 project: devicons
-stars: 2799
+stars: 2797
 description: |-
     devicons - Crisp and clear logos & icons for developers. 
 url: https://github.com/vorillaz/devicons
